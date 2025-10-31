@@ -1,0 +1,24 @@
+{
+  "name": "fhevm-sealed-auction",
+  "version": "1.0.0",
+  "description": "Hardhat project for FHEVM Sealed Bid Auction",
+  "scripts": {
+    "test": "npx hardhat test",
+    "compile": "npx hardhat compile"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.26.5"
+  },
+  "main": "hardhat.config.js",
+  "directories": {
+    "test": "test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fhevm/solidity": "github:zama-ai/fhevm-solidity",
+    "@openzeppelin/contracts": "^5.4.0"
+  }
+}
